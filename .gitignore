@@ -1,0 +1,12 @@
+# Documentos internos — NÃO publicar
+ESTRATEGIA.md
+LOG-DESAFIO-CODIGO-45.md
+ROTEIRO-VIDEO-HERO.md
+assets/LEIA-ME.txt
+
+# Sistema / dev
+.DS_Store
+Thumbs.db
+node_modules/
+.preview-server.mjs
+.claude/launch.json
